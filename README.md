@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Shubh1907-debug/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/Shubh1907-debug/LeetCode/tree/master/0567-permutation-in-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Shubh1907-debug/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1268-search-suggestions-system](https://github.com/Shubh1907-debug/LeetCode/tree/master/1268-search-suggestions-system) |
 ## Sliding Window
 |  |
 | ------- |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shubh1907-debug/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0910-smallest-range-ii](https://github.com/Shubh1907-debug/LeetCode/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/Shubh1907-debug/LeetCode/tree/master/0912-sort-an-array) |
+| [1268-search-suggestions-system](https://github.com/Shubh1907-debug/LeetCode/tree/master/1268-search-suggestions-system) |
 | [1314-matrix-block-sum](https://github.com/Shubh1907-debug/LeetCode/tree/master/1314-matrix-block-sum) |
 | [1383-maximum-performance-of-a-team](https://github.com/Shubh1907-debug/LeetCode/tree/master/1383-maximum-performance-of-a-team) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/Shubh1907-debug/LeetCode/tree/master/1865-finding-pairs-with-a-certain-sum) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/Shubh1907-debug/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0910-smallest-range-ii](https://github.com/Shubh1907-debug/LeetCode/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/Shubh1907-debug/LeetCode/tree/master/0912-sort-an-array) |
+| [1268-search-suggestions-system](https://github.com/Shubh1907-debug/LeetCode/tree/master/1268-search-suggestions-system) |
 | [1383-maximum-performance-of-a-team](https://github.com/Shubh1907-debug/LeetCode/tree/master/1383-maximum-performance-of-a-team) |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/Shubh1907-debug/LeetCode/tree/master/2225-find-players-with-zero-or-one-losses) |
 ## Counting
@@ -137,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/Shubh1907-debug/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Shubh1907-debug/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/Shubh1907-debug/LeetCode/tree/master/0912-sort-an-array) |
+| [1268-search-suggestions-system](https://github.com/Shubh1907-debug/LeetCode/tree/master/1268-search-suggestions-system) |
 | [1383-maximum-performance-of-a-team](https://github.com/Shubh1907-debug/LeetCode/tree/master/1383-maximum-performance-of-a-team) |
 ## Merge Sort
 |  |
@@ -178,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shubh1907-debug/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0436-find-right-interval](https://github.com/Shubh1907-debug/LeetCode/tree/master/0436-find-right-interval) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shubh1907-debug/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1268-search-suggestions-system](https://github.com/Shubh1907-debug/LeetCode/tree/master/1268-search-suggestions-system) |
 ## Ternary Search
 |  |
 | ------- |
@@ -219,4 +224,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/Shubh1907-debug/LeetCode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0814-binary-tree-pruning](https://github.com/Shubh1907-debug/LeetCode/tree/master/0814-binary-tree-pruning) |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/Shubh1907-debug/LeetCode/tree/master/1026-maximum-difference-between-node-and-ancestor) |
+## Trie
+|  |
+| ------- |
+| [1268-search-suggestions-system](https://github.com/Shubh1907-debug/LeetCode/tree/master/1268-search-suggestions-system) |
 <!---LeetCode Topics End-->
